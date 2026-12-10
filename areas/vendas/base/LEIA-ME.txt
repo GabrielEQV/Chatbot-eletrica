@@ -1,0 +1,3 @@
+Coloque nesta pasta "base" arquivos .md ou .txt de conhecimento que valem para TODOS os
+agentes da área (manuais, tabelas de regras, glossário). Eles são enviados junto com as
+instruções do agente escolhido.

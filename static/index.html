@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central de Ajuda</title>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <span class="logo">⚡</span>
+    <div>
+      <div class="empresa" id="empresa">Elétrica Triângulo</div>
+      <div class="titulo" id="titulo">Central de Ajuda</div>
+    </div>
+  </div>
+  <button id="btnInicio" class="btn-link" hidden>← Trocar área</button>
+</header>
+
+<main>
+  <!-- Tela 1: escolher área -->
+  <section id="telaAreas" class="tela">
+    <h1>Qual é a sua área?</h1>
+    <p class="sub">Escolha a área e depois o assistente que vai te ajudar.</p>
+    <div id="aviso" class="aviso" hidden></div>
+    <div id="listaAreas" class="grade"></div>
+  </section>
+
+  <!-- Tela 2: chat -->
+  <section id="telaChat" class="tela chat" hidden>
+    <aside class="lateral">
+      <div class="lateral-titulo" id="nomeArea"></div>
+      <div id="listaAgentes"></div>
+      <button id="btnNova" class="btn-sec">+ Nova conversa</button>
+    </aside>
+    <div class="conversa">
+      <div class="cab-agente">
+        <span id="iconeAgente"></span>
+        <div>
+          <div id="nomeAgente" class="nome-agente"></div>
+          <div id="descAgente" class="desc-agente"></div>
+        </div>
+      </div>
+      <div id="mensagens" class="mensagens"></div>
+      <form id="form" class="entrada">
+        <textarea id="pergunta" rows="2" placeholder="Digite sua pergunta... (Enter envia, Shift+Enter quebra linha)"></textarea>
+        <button type="submit" id="btnEnviar">Enviar</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- Senha da área -->
+<dialog id="dlgSenha">
+  <form method="dialog" id="formSenha">
+    <h3>Área protegida</h3>
+    <p id="dlgSenhaTexto"></p>
+    <input type="password" id="campoSenha" placeholder="Senha da área" autocomplete="off">
+    <div id="erroSenha" class="erro" hidden>Senha incorreta.</div>
+    <div class="acoes">
+      <button type="button" id="btnCancelarSenha" class="btn-sec">Cancelar</button>
+      <button type="submit">Entrar</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/app.js"></script>
+</body>
+</html>
